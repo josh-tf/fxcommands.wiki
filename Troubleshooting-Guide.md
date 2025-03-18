@@ -1,8 +1,8 @@
-# fxcommands Troubleshooting Guide
+# FXCommands Troubleshooting Guide
 
 Based on common issues and discussions, this guide addresses frequent issues you may encounter.
 
-## 1. Button Press Results in Grey Logo and No In-Game Action
+## 1. Button Press Results in Grey Logo/Error and No In-Game Action
 
 **Issue:** Pressing a Stream Deck button displays a grey logo/error, and no command executes in-game.
 
