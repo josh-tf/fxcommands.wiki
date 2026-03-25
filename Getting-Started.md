@@ -21,6 +21,8 @@ This guide walks you through installing FXCommands and setting up your first but
 3. Search for **FXCommands**
 4. Click **Install**
 
+![FXCommands on the Stream Deck Marketplace](images/sd-marketplace.png)
+
 > **Note:** The Marketplace version may be outdated while updates are pending approval. If you experience issues such as "action not found" or missing settings, install manually instead.
 
 ### Manual Installation
@@ -39,11 +41,15 @@ This guide walks you through installing FXCommands and setting up your first but
 - In the Stream Deck app, find **FXCommands** in the actions list (right panel)
 - Drag the **Run Command** action onto an empty button slot
 
+![Dragging the Run Command action onto the Stream Deck](images/sd-drag-action.png)
+
 ### 2. Configure a command
 
 - Click the button to open its settings
 - In the **On Press** field, enter a command — for example: `e wave`
 - Leave **On Release** empty for now
+
+![Basic command settings](images/sd-settings-basic.png)
 
 ### 3. Test it
 
@@ -69,6 +75,8 @@ This is useful for hold-to-activate scenarios. For example:
 - **On Press:** `e sit` (start sitting)
 - **On Release:** `e c` (cancel emote when you release)
 
+![Press and release settings](images/sd-settings-press-release.png)
+
 For most use cases, just use **On Press** and leave **On Release** empty.
 
 ---
@@ -77,9 +85,13 @@ For most use cases, just use **On Press** and leave **On Release** empty.
 
 Under **Advanced Options**, you can set the **Number of States** (1-5). Each stage has its own pair of press/release commands.
 
+![Advanced settings with multiple stages](images/sd-settings-advanced.png)
+
 - **Stage 0** runs first, then **Stage 1**, and so on
 - After the last stage, it cycles back to **Stage 0**
 - The button icon changes to reflect which stage is active
+
+![Button icons cycling through stages](images/sd-button-states.png)
 
 See [Command Syntax](Command-Syntax) for detailed syntax options, or [Examples](Examples) for real-world setups.
 

@@ -67,6 +67,8 @@ e think;me thinking;{2000ms};e c
 
 The second example: triggers the think emote, sends a /me, waits 2 seconds, then cancels the emote.
 
+![Delayed command settings](images/sd-settings-delayed.png)
+
 ### Combining chains and delays
 
 You can mix single `;` chains with delays in the same command:
@@ -101,11 +103,15 @@ Stages let a single button cycle through different commands with each press.
 3. Each press executes the current stage's command, then advances to the next
 4. After the last stage, it wraps back to Stage 0
 
+![Advanced settings with staged commands](images/sd-settings-advanced.png)
+
 ### Stage advancement
 
 - The stage advances on **key release** (not key press)
 - The button icon updates to reflect the current stage
 - Stage state persists — the button remembers which stage it's on
+
+![Button icons for each stage](images/sd-button-states.png)
 
 ### Combining stages with other syntax
 

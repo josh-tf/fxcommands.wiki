@@ -1,5 +1,7 @@
 # FXCommands Wiki
 
+![FXCommands Banner](images/banner.png)
+
 **FXCommands** is a Stream Deck plugin for sending console commands to a **FiveM** or **RedM** game client running on the same PC.
 
 ---

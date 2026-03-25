@@ -8,6 +8,8 @@ This guide covers common issues and solutions for FXCommands. If your issue isn'
 
 When you press a button and see a grey/warning flash, it means the plugin failed to send the command to the game client.
 
+![Alert icon on a Stream Deck button](images/sd-alert-icon.png)
+
 ### Game is not running
 
 FXCommands connects to the FiveM/RedM client console on `localhost:29200`. The game **must be running** on the same PC for commands to work.

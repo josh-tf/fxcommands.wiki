@@ -81,6 +81,8 @@ Set **Number of States** to `2`.
 
 Press once to sit, press again to cancel (stand up).
 
+![Button states cycling through stages](images/sd-button-states.png)
+
 ### Radio on / off
 
 Set **Number of States** to `2`.
@@ -138,6 +140,8 @@ Set **Number of States** to `4`.
 | On Release | `e c` |
 
 Hold the button to sit, release to stand. No stages needed — uses a single state with both fields.
+
+![Press and release settings](images/sd-settings-press-release.png)
 
 ### Hold-to-aim
 
