@@ -50,13 +50,13 @@ The `ConnectionManager` builds this frame and writes it to the TCP socket. The g
 
 ## Connection Lifecycle
 
-1. **Pre-connect on appear** -When a button appears on the Stream Deck (profile load, app start), the plugin opens a TCP connection to `localhost:29200` so the first key press sends immediately with no connection delay.
+1. **Pre-connect on appear** - When a button appears on the Stream Deck (profile load, app start), the plugin opens a TCP connection to `localhost:29200` so the first key press sends immediately with no connection delay.
 
-2. **Lazy reconnect** -If the connection drops (game closed, network reset), the next `send()` call attempts to reconnect before sending.
+2. **Lazy reconnect** - If the connection drops (game closed, network reset), the next `send()` call attempts to reconnect before sending.
 
-3. **Persistent socket** -A single TCP connection is reused across all button presses. The socket uses `TCP_NODELAY` for minimal latency and `keepAlive` (10s interval) to detect dead connections.
+3. **Persistent socket** - A single TCP connection is reused across all button presses. The socket uses `TCP_NODELAY` for minimal latency and `keepAlive` (10s interval) to detect dead connections.
 
-4. **Graceful cleanup** -When a button disappears (profile switch, plugin unload), its state is cleaned up from memory.
+4. **Graceful cleanup** - When a button disappears (profile switch, plugin unload), its state is cleaned up from memory.
 
 ---
 
@@ -92,10 +92,10 @@ Each command token is sent as a separate CMND frame, with `await sleep(ms)` betw
 
 Each button instance tracks its own **current stage** (0-4). The state machine works as follows:
 
-1. **Key down** -Read the current stage, execute that stage's **On Press** command
-2. **Key up** -Execute the current stage's **On Release** command, then advance to the next stage
-3. **Stage wrap** -`nextState = (currentState + 1) % desiredStates`
-4. **Visual update** -The button icon updates to reflect the new stage (Stream Deck supports up to 5 visual states)
+1. **Key down** - Read the current stage, execute that stage's **On Press** command
+2. **Key up** - Execute the current stage's **On Release** command, then advance to the next stage
+3. **Stage wrap** - `nextState = (currentState + 1) % desiredStates`
+4. **Visual update** - The button icon updates to reflect the new stage (Stream Deck supports up to 5 visual states)
 
 State is stored both in-memory (for fast access) and in the Stream Deck settings (for persistence across restarts).
 
@@ -113,5 +113,5 @@ The settings UI (`PluginActionPI.html`) communicates with the plugin via the Str
 
 ## See Also
 
-- [Contributing](Contributing) -Development setup and workflow
-- [Command Syntax](Command-Syntax) -User-facing syntax reference
+- [Contributing](Contributing) - Development setup and workflow
+- [Command Syntax](Command-Syntax) - User-facing syntax reference

@@ -26,7 +26,7 @@ npm install
 
 ```
 src/
-  plugin.ts                 # Entry point -registers the action
+  plugin.ts                 # Entry point - registers the action
   connection-manager.ts     # TCP/CMND protocol handler
   actions/
     fx-command.ts           # Main action logic (state machine, delays)
@@ -58,8 +58,8 @@ This runs the full build pipeline:
 4. Packages the `.streamDeckPlugin` installer file
 
 Output:
-- `dist/tf.josh.fxcommands.sdPlugin/` -unpacked plugin
-- `dist/tf.josh.fxcommands.streamDeckPlugin` -installable package
+- `dist/tf.josh.fxcommands.sdPlugin/` - unpacked plugin
+- `dist/tf.josh.fxcommands.streamDeckPlugin` - installable package
 
 ### Watch mode
 
@@ -166,5 +166,5 @@ npm run release
 
 ## See Also
 
-- [How It Works](How-It-Works) -Technical overview of the plugin architecture
-- [Command Syntax](Command-Syntax) -Feature reference
+- [How It Works](How-It-Works) - Technical overview of the plugin architecture
+- [Command Syntax](Command-Syntax) - Feature reference

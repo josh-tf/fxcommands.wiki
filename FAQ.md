@@ -6,7 +6,7 @@ Quick answers to common questions about FXCommands.
 
 ### Does FXCommands work with RedM?
 
-Yes. FXCommands works with both **FiveM** and **RedM**. Both games use the same console protocol -no extra configuration needed.
+Yes. FXCommands works with both **FiveM** and **RedM**. Both games use the same console protocol - no extra configuration needed.
 
 ---
 
@@ -36,7 +36,7 @@ FXCommands sends commands to the game console, not the chat box. However, if you
 
 ### What happens if I press a button while not in-game?
 
-The button will flash a grey alert icon indicating the command failed to send. No harm done -just launch the game and try again.
+The button will flash a grey alert icon indicating the command failed to send. No harm done - just launch the game and try again.
 
 ---
 
@@ -58,7 +58,7 @@ The plugin itself supports macOS, but FiveM and RedM are **Windows only**. Since
 
 ---
 
-### The Marketplace version seems outdated -what should I do?
+### The Marketplace version seems outdated - what should I do?
 
 New versions require Elgato Marketplace approval which can take time. Install the latest version manually:
 
@@ -71,7 +71,7 @@ New versions require Elgato Marketplace approval which can take time. Install th
 ### How do I update the plugin?
 
 - **Marketplace install:** Updates come through the Stream Deck Store automatically once approved
-- **Manual install:** Download the latest `.streamDeckPlugin` from the [releases page](https://github.com/josh-tf/fxcommands/releases/latest) and double-click to install -it will replace the existing version
+- **Manual install:** Download the latest `.streamDeckPlugin` from the [releases page](https://github.com/josh-tf/fxcommands/releases/latest) and double-click to install - it will replace the existing version
 
 Your button configurations are preserved when updating.
 
@@ -96,6 +96,6 @@ Check the [Troubleshooting Guide](Troubleshooting-Guide) for more detailed solut
 
 ## See Also
 
-- [Getting Started](Getting-Started) -Installation and first setup
-- [Command Syntax](Command-Syntax) -Full syntax reference
-- [Troubleshooting Guide](Troubleshooting-Guide) -Detailed problem solving
+- [Getting Started](Getting-Started) - Installation and first setup
+- [Command Syntax](Command-Syntax) - Full syntax reference
+- [Troubleshooting Guide](Troubleshooting-Guide) - Detailed problem solving

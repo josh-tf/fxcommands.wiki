@@ -10,26 +10,26 @@
 
 ### For Users
 
-- **[Getting Started](Getting-Started)** -Installation and first button setup
-- **[Command Syntax](Command-Syntax)** -Chains, delays, stages, and syntax reference
-- **[Examples](Examples)** -Ready-to-use button configurations for common RP scenarios
-- **[FAQ](FAQ)** -Quick answers to common questions
-- **[Troubleshooting Guide](Troubleshooting-Guide)** -Solutions for common issues
+- **[Getting Started](Getting-Started)** - Installation and first button setup
+- **[Command Syntax](Command-Syntax)** - Chains, delays, stages, and syntax reference
+- **[Examples](Examples)** - Ready-to-use button configurations for common RP scenarios
+- **[FAQ](FAQ)** - Quick answers to common questions
+- **[Troubleshooting Guide](Troubleshooting-Guide)** - Solutions for common issues
 
 ### For Developers
 
-- **[Contributing](Contributing)** -Development setup, code quality, and PR workflow
-- **[How It Works](How-It-Works)** -Technical overview of the CMND protocol and plugin architecture
+- **[Contributing](Contributing)** - Development setup, code quality, and PR workflow
+- **[How It Works](How-It-Works)** - Technical overview of the CMND protocol and plugin architecture
 
 ---
 
 ## Features at a Glance
 
 - Send any console command with a single button press
-- **Chained commands** -run multiple commands at once with `;`
-- **Delayed commands** -add timed pauses with `;;` or `{NNNms}`
-- **Staged buttons** -cycle through up to 5 different commands per button
-- **Press and release** -separate commands for key down and key up
+- **Chained commands** - run multiple commands at once with `;`
+- **Delayed commands** - add timed pauses with `;;` or `{NNNms}`
+- **Staged buttons** - cycle through up to 5 different commands per button
+- **Press and release** - separate commands for key down and key up
 - Works with both **FiveM** and **RedM**
 
 ---
