@@ -16,7 +16,7 @@ e wave
 me waves hello
 ```
 
-The command is sent directly to the game client — no prefix or special formatting needed.
+The command is sent directly to the game client -no prefix or special formatting needed.
 
 > **Tip:** If a command doesn't work through FXCommands, try it in the in-game console first (`F8`). If it doesn't work there either, the issue is with the command itself, not the plugin.
 
@@ -35,7 +35,7 @@ This sends the entire string to FiveM, which processes both commands sequentiall
 **Rules:**
 - Do not add spaces around the `;`
 - All chained commands execute almost simultaneously
-- This is a native FiveM/RedM feature — the plugin simply passes the string through
+- This is a native FiveM/RedM feature -the plugin simply passes the string through
 
 ---
 
@@ -109,13 +109,13 @@ Stages let a single button cycle through different commands with each press.
 
 - The stage advances on **key release** (not key press)
 - The button icon updates to reflect the current stage
-- Stage state persists — the button remembers which stage it's on
+- Stage state persists -the button remembers which stage it's on
 
 ![Button icons for each stage](images/sd-button-states.png)
 
 ### Combining stages with other syntax
 
-Each stage's command field supports the full syntax — chains, delays, or both:
+Each stage's command field supports the full syntax -chains, delays, or both:
 
 **Stage 0:** `e sit;me sits down`
 **Stage 1:** `e c;{500ms};me stretches`
@@ -135,6 +135,6 @@ Each stage's command field supports the full syntax — chains, delays, or both:
 
 ## See Also
 
-- [Examples](Examples) — Real-world button configurations
-- [Getting Started](Getting-Started) — First button setup
-- [Troubleshooting Guide](Troubleshooting-Guide) — Fixing command issues
+- [Examples](Examples) -Real-world button configurations
+- [Getting Started](Getting-Started) -First button setup
+- [Troubleshooting Guide](Troubleshooting-Guide) -Fixing command issues

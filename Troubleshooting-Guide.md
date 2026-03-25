@@ -69,15 +69,15 @@ In rare cases, a slow or heavily loaded game server may delay command processing
 Commands are sent exactly as entered to the FiveM/RedM console. Ensure the command is valid by testing it in the in-game console (`F8`) first.
 
 - Use the correct format, e.g. `me [action]` or `e [emote]`
-- Some server frameworks register commands differently — if a command doesn't work, try prefixing it with `/` (e.g. `/me action`) as some servers require it
+- Some server frameworks register commands differently -if a command doesn't work, try prefixing it with `/` (e.g. `/me action`) as some servers require it
 
 ### Chained command issues
 
 A single `;` chains commands natively in FiveM (both run in the same console submission). If chained commands aren't working:
 
 - Ensure you're using a **single** semicolon: `e sit;me relaxes on the ground`
-- Do **not** add spaces around the `;` — use `cmd1;cmd2`, not `cmd1 ; cmd2`
-- Note that chained commands run almost simultaneously — if you need a pause between them, use delayed syntax instead (see below)
+- Do **not** add spaces around the `;` -use `cmd1;cmd2`, not `cmd1 ; cmd2`
+- Note that chained commands run almost simultaneously -if you need a pause between them, use delayed syntax instead (see below)
 
 ### Delayed command syntax issues
 
@@ -90,7 +90,7 @@ The delay syntax allows pauses between commands. Common mistakes:
 | `{500ms}` | Custom delay of 500ms |
 
 **Common mistakes:**
-- Using `{500}` instead of `{500ms}` — the `ms` suffix is **required**
+- Using `{500}` instead of `{500ms}` -the `ms` suffix is **required**
 - Using `;;` when you meant `;` (or vice versa)
 - Forgetting that `;;` is a delay, not a double-chain
 
@@ -129,7 +129,7 @@ Stream Deck software updates can occasionally affect plugin compatibility.
 
 ## FiveM vs RedM
 
-FXCommands works with **both FiveM and RedM**. Both games use the same console protocol on port `29200`. No additional configuration is needed — just ensure the game is running on the same PC.
+FXCommands works with **both FiveM and RedM**. Both games use the same console protocol on port `29200`. No additional configuration is needed -just ensure the game is running on the same PC.
 
 ---
 

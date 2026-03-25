@@ -46,7 +46,7 @@ This guide walks you through installing FXCommands and setting up your first but
 ### 2. Configure a command
 
 - Click the button to open its settings
-- In the **On Press** field, enter a command — for example: `e wave`
+- In the **On Press** field, enter a command -for example: `e wave`
 - Leave **On Release** empty for now
 
 ![Basic command settings](images/sd-settings-basic.png)
@@ -99,6 +99,6 @@ See [Command Syntax](Command-Syntax) for detailed syntax options, or [Examples](
 
 ## Next Steps
 
-- [Command Syntax](Command-Syntax) — Learn about chaining, delays, and staged commands
-- [Examples](Examples) — Copy-paste button setups for common scenarios
-- [Troubleshooting Guide](Troubleshooting-Guide) — Fix common issues
+- [Command Syntax](Command-Syntax) -Learn about chaining, delays, and staged commands
+- [Examples](Examples) -Copy-paste button setups for common scenarios
+- [Troubleshooting Guide](Troubleshooting-Guide) -Fix common issues

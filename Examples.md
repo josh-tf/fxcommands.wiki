@@ -30,7 +30,7 @@ Ready-to-use button configurations for common FiveM/RedM scenarios. Copy the com
 |-------|---------|
 | On Press | `e sit;me relaxes on the ground` |
 
-Both commands fire together — the emote plays and the /me text appears simultaneously.
+Both commands fire together -the emote plays and the /me text appears simultaneously.
 
 ### Quick status update
 
@@ -139,7 +139,7 @@ Set **Number of States** to `4`.
 | On Press | `e sit` |
 | On Release | `e c` |
 
-Hold the button to sit, release to stand. No stages needed — uses a single state with both fields.
+Hold the button to sit, release to stand. No stages needed -uses a single state with both fields.
 
 ![Press and release settings](images/sd-settings-press-release.png)
 
@@ -176,16 +176,16 @@ Stage 0 uses a delayed sequence, Stage 1 uses a simple chain.
 
 ## Tips
 
-- **Start simple** — get a single command working before adding chains or delays
-- **Test in console** — always verify commands work in-game (`F8`) before configuring buttons
-- **Use stages for toggles** — 2 stages is the most common setup (on/off)
-- **Use delays for RP** — spaced-out /me messages read more naturally than instant ones
-- **Label your buttons** — set a custom title in Stream Deck so you remember what each button does
+- **Start simple** -get a single command working before adding chains or delays
+- **Test in console** -always verify commands work in-game (`F8`) before configuring buttons
+- **Use stages for toggles** -2 stages is the most common setup (on/off)
+- **Use delays for RP** -spaced-out /me messages read more naturally than instant ones
+- **Label your buttons** -set a custom title in Stream Deck so you remember what each button does
 
 ---
 
 ## See Also
 
-- [Command Syntax](Command-Syntax) — Full syntax reference
-- [Getting Started](Getting-Started) — First button setup
-- [Troubleshooting Guide](Troubleshooting-Guide) — Fix common issues
+- [Command Syntax](Command-Syntax) -Full syntax reference
+- [Getting Started](Getting-Started) -First button setup
+- [Troubleshooting Guide](Troubleshooting-Guide) -Fix common issues
