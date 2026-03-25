@@ -1,4 +1,3 @@
-# Command Syntax
 
 FXCommands supports several ways to structure commands, from simple single commands to multi-step delayed sequences.
 

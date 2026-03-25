@@ -1,4 +1,3 @@
-# Contributing
 
 Thanks for your interest in contributing to FXCommands. This guide covers the development setup, project structure, and contribution workflow.
 

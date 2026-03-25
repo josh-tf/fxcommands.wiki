@@ -1,4 +1,3 @@
-# Getting Started
 
 This guide walks you through installing FXCommands and setting up your first button.
 

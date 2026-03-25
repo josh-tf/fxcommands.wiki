@@ -1,4 +1,3 @@
-# FAQ
 
 Quick answers to common questions about FXCommands.
 

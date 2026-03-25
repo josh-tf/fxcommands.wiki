@@ -1,4 +1,3 @@
-# Troubleshooting Guide
 
 This guide covers common issues and solutions for FXCommands. If your issue isn't listed here, please [open a GitHub Issue](https://github.com/josh-tf/fxcommands/issues).
 

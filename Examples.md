@@ -1,4 +1,3 @@
-# Examples
 
 Ready-to-use button configurations for common FiveM/RedM scenarios. Copy the command strings directly into your button settings.
 

@@ -1,4 +1,3 @@
-# How It Works
 
 A technical overview of FXCommands for contributors and curious users.
 

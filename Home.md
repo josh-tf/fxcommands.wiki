@@ -1,4 +1,3 @@
-# FXCommands Wiki
 
 ![FXCommands Banner](images/banner.png)
 
