@@ -11,6 +11,8 @@
 
 - **[Getting Started](Getting-Started)** - Installation and first button setup
 - **[Command Syntax](Command-Syntax)** - Chains, delays, stages, and syntax reference
+- **[Dials](Dials)** - Stream Deck + dial support: turning, pushing and tapping
+- **[Command Responses](Command-Responses)** - Show a value your server sends back on the button
 - **[Examples](Examples)** - Ready-to-use button configurations for common RP scenarios
 - **[FAQ](FAQ)** - Quick answers to common questions
 - **[Troubleshooting Guide](Troubleshooting-Guide)** - Solutions for common issues
@@ -28,6 +30,8 @@
 - **Chained commands** - run multiple commands at once with `;`
 - **Delayed commands** - add timed pauses with `;;` or `{NNNms}`
 - **Staged buttons** - cycle through up to 5 different commands per button
+- **Dials** - separate commands for turning, pushing and tapping a Stream Deck + dial
+- **Command responses** - display a value your server sends back
 - **Press and release** - separate commands for key down and key up
 - Works with both **FiveM** and **RedM**
 
